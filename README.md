@@ -1,10 +1,14 @@
-# mh_infrared
-Infrared codes sender and reciever app for MicroHydra
+### IR remote for M5Stack Cardputer (ADV) - UIFlow2 MicroPython
 
-This code can open .ir files, which you can get by exporting [Mi Remote Database](https://github.com/ysard/mi_remote_database) in Flipper format, and saving it in /sd/ir
+Based on github.com/ndrnmnk/mh_infrared for MicroHydra.
+Used github.com/meloncookie/RemotePy [UpyIrRx.py and UpyIrTx.py](https://github.com/meloncookie/RemotePy)
 
-Also you can scan signals using this code and external ir reciever module
+You need to use M5Burner to flash UIflow2 firmware and then send the file to your Cardputer using UIFlow2, Thonny or other app.
 
-UpyIrRx.py and UpyIrTx.py are stolen from [here](https://github.com/meloncookie/RemotePy)
+This code can open .ir files both raw and parsed from flash memory and SD card.
 
-Would be easier to code, if russians weren't bombing our power plants. [Help Ukraine](https://u24.gov.ua/)
+Also you can scan signals using this code and external ir receiver module
+
+UpyIrRx.py and UpyIrTx.py are stolen from 
+
+#Made in Brasil 
