@@ -1,6 +1,6 @@
 ### IR remote for M5Stack Cardputer (ADV) - UIFlow2 MicroPython
 
-Based on github.com/ndrnmnk/mh_infrared for MicroHydra.
+Based on [mh_infrared](https:/github.com/ndrnmnk/mh_infrared) for MicroHydra.
 Used github.com/meloncookie/RemotePy [UpyIrRx.py and UpyIrTx.py](https://github.com/meloncookie/RemotePy)
 
 You need to use M5Burner to flash UIflow2 firmware and then send the file to your Cardputer using UIFlow2, Thonny or other app.
